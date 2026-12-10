@@ -1,42 +1,47 @@
-# 🌷 Hi, I'm Harika!
+# 🖤 Hi, I'm Harika!
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=B57EDC&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;AI+%26+ML+Enthusiast;Python+Developer;Always+Learning+Something+New!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;AI+%26+ML+Enthusiast;Python+Developer;Building+Ideas+Into+Reality!" alt="Typing Animation" />
 
-### ✨ Turning Ideas Into Reality Through Code ✨
+### Building • Learning • Innovating
+
+<p>
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-00D9FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-8A2BE2?style=flat-square" />
+</p>
 
 </div>
 
 ---
 
-## 💗 About Me
+## 👩‍💻 About Me
 
-- 🎓 B.Tech in Computer Science and Engineering
+- 🎓 B.Tech Computer Science and Engineering Student
 - 🏫 Visakha Institute of Engineering and Technology, Visakhapatnam
 - 📅 Expected Graduation: 2027
 - 💻 Interested in Software Development and Web Technologies
 - 🤖 Passionate about Artificial Intelligence and Machine Learning
-- 🌱 Learning programming and problem-solving
+- 🌱 Improving my coding and problem-solving skills
 - 🎯 Aspiring Software Developer
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ Technical Skills
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,python,java" />
+<img src="https://skillicons.dev/icons?i=c,python,java&theme=dark" />
 
-### Web Technologies
+### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
-### Tools
+### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
@@ -48,22 +53,23 @@
 
 ### 🌸 Satya Mehndi Arts Website
 
-<img src="https://img.shields.io/badge/Project-Completed-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-COMPLETED-00C853?style=for-the-badge" />
 
 </div>
 
 A modern portfolio website designed for a Mehndi artist.
 
-**Highlights:**
+**Key Features:**
 
-- 🌷 Elegant and attractive website design
-- 🎨 Mehndi design gallery
+- 🎨 Elegant Mehndi design gallery
 - 🖼️ Interactive design showcase
-- 📱 Responsive user interface
+- 📱 Modern user interface
 - 📲 WhatsApp booking integration
-- ✨ Modern visual experience
+- ✨ Luxury-inspired visual design
 
-**Technologies Used:** HTML | CSS | JavaScript
+**Technologies Used:**
+
+`HTML` `CSS` `JavaScript`
 
 ---
 
@@ -71,20 +77,17 @@ A modern portfolio website designed for a Mehndi artist.
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Harika807&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=Harika807&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harika807&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harika807&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most Used Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Harika807&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=Harika807&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Contribution Streak" />
 
 </div>
 
-
-
-
-
+---
 
 ## 💼 LinkedIn Profile
 
@@ -92,39 +95,24 @@ A modern portfolio website designed for a Mehndi artist.
 
 <a href="https://www.linkedin.com/in/tandyala-harika-b61763439/">
 
-<img src="https://img.shields.io/badge/TANDYALA%20HARIKA-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-TANDYALA%20HARIKA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 
 </a>
 
-### 🌷 Tandyala Harika
+### Tandyala Harika
 
-**Computer Science Engineering Student | Aspiring Software Developer**
-
-✨ Let's connect and grow professionally!
+Computer Science Engineering Student | Aspiring Software Developer
 
 </div>
 
-## 🌸 Let's Connect
+---
 
 <div align="center">
 
-<a href="https://github.com/Harika807">
-<img src="https://img.shields.io/badge/GitHub-Harika807-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+### 🖤 Code. Create. Innovate.
 
-<a href="YOUR_ACTUAL_LINKEDIN_PROFILE_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Tandyala_Harika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+*Every expert was once a beginner.*
 
-</div>
-
-
-<div align="center">
-
-### 💜 Dream. Learn. Build. Repeat.
-
-✨ Thanks for visiting my GitHub profile! ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=120&section=footer" />
 
 </div>
