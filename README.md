@@ -104,8 +104,6 @@ A modern portfolio website designed for a Mehndi artist.
 
 </div>
 
----
-
 ## 🌸 Let's Connect
 
 <div align="center">
@@ -119,7 +117,7 @@ A modern portfolio website designed for a Mehndi artist.
 </a>
 
 </div>
----
+
 
 <div align="center">
 
