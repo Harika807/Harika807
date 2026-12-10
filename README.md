@@ -82,17 +82,23 @@ A modern portfolio website designed for a Mehndi artist.
 </div>
 
 
+
+
 ## 💼 LinkedIn Profile
 
 <div align="center">
 
 <a href="YOUR_LINKEDIN_PROFILE_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Tandyala%20Harika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/TANDYALA%20HARIKA-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="450" height="80" />
 </a>
 
-### 🌷 Connect with me on LinkedIn!
+### 🌷 Tandyala Harika
+Computer Science Engineering Student
+
+✨ Aspiring Software Developer | AI & ML Enthusiast
 
 </div>
+
 
 
 ---
