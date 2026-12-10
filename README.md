@@ -80,6 +80,21 @@ A modern portfolio website designed for a Mehndi artist.
 <img src="https://streak-stats.demolab.com/?user=Harika807&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
 
 </div>
+---
+
+## 💼 LinkedIn Profile
+
+<div align="center">
+
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Tandyala%20Harika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+### 🌷 Connect with me on LinkedIn!
+
+</div>
+
+---
 
 ---
 
