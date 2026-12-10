@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Software%20Development-00D9FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Interest-Webdevelopment-8A2BE2?style=flat-square" />
 </p>
 
 </div>
