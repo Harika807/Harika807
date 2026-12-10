@@ -84,22 +84,25 @@ A modern portfolio website designed for a Mehndi artist.
 
 
 
+
+
 ## 💼 LinkedIn Profile
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_PROFILE_URL">
-<img src="https://img.shields.io/badge/TANDYALA%20HARIKA-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="450" height="80" />
+<a href="https://www.linkedin.com/in/tandyala-harika-b61763439/">
+
+<img src="https://img.shields.io/badge/TANDYALA%20HARIKA-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+
 </a>
 
 ### 🌷 Tandyala Harika
-Computer Science Engineering Student
 
-✨ Aspiring Software Developer | AI & ML Enthusiast
+**Computer Science Engineering Student | Aspiring Software Developer**
+
+✨ Let's connect and grow professionally!
 
 </div>
-
-
 
 ---
 
