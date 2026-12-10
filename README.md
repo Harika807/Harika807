@@ -51,7 +51,7 @@ A beautiful, responsive portfolio website designed for a Mehndi artist.
 
 **Technologies Used:**
 
-HTML | CSS | JavaScript
+HTML | CSS | JavaScript|
 
 ---
 
