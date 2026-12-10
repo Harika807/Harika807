@@ -71,13 +71,13 @@ A modern portfolio website designed for a Mehndi artist.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Harika807&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" />
+<img src="https://github-readme-stats.vercel.app/api?username=Harika807&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harika807&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harika807&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=Harika807&theme=tokyonight&hide_border=true&border_radius=15" />
+<img src="https://streak-stats.demolab.com/?user=Harika807&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
 
 </div>
 
