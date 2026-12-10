@@ -37,11 +37,25 @@
 | Project | Description |
 |---|---|
 | 🌍 AI Travel Planner | AI-powered travel planning application |
-| 🎬 Movie Night Matcher | Website for finding movies |
-| 🧠 Second Brain | Personal note-taking application |
-| 🤖 AI Chatbot | Educational question-answering chatbot |
+| 🎬 Movie Night Matcher | Website for finding movies|
+
+|### 🌸 Satya Mehndi Arts – Website
+
+A beautiful, responsive portfolio website designed for a Mehndi artist.
+
+- 🎨 Bridal, Floral, Arabic and Custom Mehndi galleries
+- 🖼️ Interactive design gallery with photo zoom
+- 📲 WhatsApp booking integration
+- ✨ Modern and attractive website design
+- 🌐 Live Website: [Visit Satya Mehndi Arts](https://harika807.github.io/satya-mehandi-arts/)
+
+**Technologies Used:**
+
+HTML | CSS | JavaScript
 
 ---
+
+
 
 ## 📊 GitHub Statistics
 
