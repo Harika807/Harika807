@@ -94,8 +94,11 @@ A modern portfolio website created for a Mehndi artist.
 
 <a href="https://github.com/Harika807">
 <img src="https://img.shields.io/badge/GitHub-Harika807-24292F?style=for-the-badge&logo=github&logoColor=white" />
-  <a href="YOUR-PORTFOLIO-LINK" target="_blank">
-  My Portfolio ↗
+ 
+<a href="YOUR-PORTFOLIO-LINK" target="_blank" class="social-badge">
+  <span>🌐 PORTFOLIO</span>
+  <strong>MY WEBSITE</strong>
+
 
 </a>
 
