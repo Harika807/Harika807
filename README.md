@@ -96,10 +96,9 @@ A modern portfolio website created for a Mehndi artist.
 <img src="https://img.shields.io/badge/GitHub-Harika807-24292F?style=for-the-badge&logo=github&logoColor=white" />
  
 
-<a href="YOUR-PORTFOLIO-LINK">
-  <img src="https://img.shields.io/badge/🌐_PORTFOLIO-MY_WEBSITE-1769aa?style=for-the-badge" />
+<a href="https://harika807.github.io/harika-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=googlechrome" />
 </a>
-
 
 <a href="https://www.linkedin.com/in/tandyala-harika-b61763439/">
 <img src="https://img.shields.io/badge/LinkedIn-Tandyala%20Harika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
